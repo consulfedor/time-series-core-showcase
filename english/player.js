@@ -787,6 +787,13 @@
         ...(phrase.recognitionLabel ? { recognitionLabel: safeString(phrase.recognitionLabel) } : {}),
         language: safeString(phrase.language, 'mixed'),
         kind: safeString(phrase.kind, 'fragment'),
+        phraseCue: Array.isArray(phrase.words) && phrase.words.length === 0 &&
+          phrase.wordTimingClaim !== true && (
+            (phrase.timingGranularity === 'phrase' &&
+              (phrase.phraseTimingReview || (Array.isArray(phrase.reviewFlags) &&
+                phrase.reviewFlags.includes('reviewed_phrase_timing')))) ||
+            (phrase.timingGranularity === 'atomic_numeric' && phrase.wordTimingClaim === false)
+          ),
         words: Array.isArray(phrase.words) ? phrase.words.filter((word) => word && typeof word.text === 'string' && finite(word.start) && finite(word.end) && word.end >= word.start).map((word) => ({
           text: word.text,
           start: clamp(word.start, 0, duration),
@@ -883,8 +890,16 @@
     if (cached) return cached;
     const nodes = [];
     const wordNodes = [];
+    let phraseNode = null;
     if (!phrase.words.length) {
-      nodes.push(document.createTextNode(phrase.text));
+      if (phrase.phraseCue && phrase.start < phrase.end && phrase.text.trim()) {
+        phraseNode = document.createElement('span');
+        phraseNode.className = 'karaoke-phrase';
+        phraseNode.textContent = phrase.text;
+        nodes.push(phraseNode);
+      } else {
+        nodes.push(document.createTextNode(phrase.text));
+      }
     } else {
       phrase.words.forEach((word, index) => {
         if (index > 0) nodes.push(document.createTextNode(' '));
@@ -902,7 +917,7 @@
       status.textContent = phrase.recognitionLabel;
       nodes.push(status);
     }
-    cached = { id: phrase.id, nodes, words: phrase.words, wordNodes };
+    cached = { id: phrase.id, nodes, words: phrase.words, wordNodes, phraseNode };
     phraseDomCache.set(phrase.id, cached);
     return cached;
   }
@@ -921,7 +936,7 @@
     }
   }
 
-  function appendPhraseText(container, phrase, time, highlightWords) {
+  function appendPhraseText(container, phrase, time, highlight) {
     const cached = getPhraseDom(phrase);
     const phraseId = phrase ? phrase.id : null;
     if (displayedPhraseId !== phraseId) {
@@ -942,7 +957,8 @@
       const message = els.audio.paused ? 'Нажмите «Play», чтобы начать занятие.' : 'Урок начинается…';
       if (container.textContent !== message) container.textContent = message;
     }
-    const nextWordIndex = highlightWords ? cached.words.findIndex((word) => word.start <= time && time < word.end) : -1;
+    cached.phraseNode?.classList.toggle('is-active', highlight && phrase.start <= time && time < phrase.end);
+    const nextWordIndex = highlight ? cached.words.findIndex((word) => word.start <= time && time < word.end) : -1;
     if (nextWordIndex !== displayedWordIndex) {
       if (displayedWordIndex >= 0 && cached.wordNodes[displayedWordIndex]) cached.wordNodes[displayedWordIndex].classList.remove('is-active');
       if (nextWordIndex >= 0 && cached.wordNodes[nextWordIndex]) {

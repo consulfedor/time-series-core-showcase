@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "project": "english_practice",
-  "releaseId": "english-pimsleur-level1-981e1d4efcf6",
+  "releaseId": "english-pimsleur-level1-006df014913a",
   "scope": "Pimsleur Level I, 30 lessons",
   "sourceReleaseId": "english-pilot-v1-578bd2cb7a6b",
   "sourceRevision": "sha256:578bd2cb7a6b36439bd6765152dc378ad0b94b883756ed60b486f5e896fbe116",
   "sourceOperatorAcceptance": false,
   "humanListeningVerified": false,
-  "projectionRevision": "sha256:981e1d4efcf685c4a53ee8c89ccb65800cecad6f6dbcfbfb007c01ec252cb010",
+  "projectionRevision": "sha256:006df014913a6e15f2e5df3cbbfb03f106f9ffa1f8e9547d7c1fa416c10c52bd",
   "publicationAuthority": "Portfolio release",
   "lessonRevision": "pimsleur-i-01-v1-observer-b4eb11f612c3",
   "lessonRevisions": {
@@ -90,12 +90,12 @@
     },
     {
       "path": "lesson.css",
-      "sha256": "e635aa032e58a3748e28de556bf2e80cda9349ee8b08ed2d9146aa8aa8493be0",
-      "bytes": 24103
+      "sha256": "fdabeb8b90167f2b0ed054c1f5685c8e7a21ad767d7a0e53fb2ba59ac39752d1",
+      "bytes": 24326
     },
     {
       "path": "lesson.html",
-      "sha256": "d934137e1228891a4bb8daf88896af483b9c851beb8f8c5cd387e82b6bdc052e",
+      "sha256": "86712ad691cbe007defdaa3a3a780fbbe1a6de09e5d9afce26a51d5776669459",
       "bytes": 13509
     },
     {
@@ -405,8 +405,8 @@
     },
     {
       "path": "player.js",
-      "sha256": "8d0544220b97fcc397957982dd95873be00124375b25c4fc2358c5d38ba7f56f",
-      "bytes": 2430567
+      "sha256": "945a2a68a83d38e3d24247b2b0652ba4cc0124ff944e3d240f7962b43b9ddf94",
+      "bytes": 2431439
     }
   ]
 }

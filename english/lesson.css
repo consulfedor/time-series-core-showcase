@@ -69,6 +69,7 @@
 .karaoke-text[data-single-word="true"] { white-space: nowrap; overflow-wrap: normal; }
 .karaoke-word { border-radius: 7px; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: .025em .035em; margin-inline: -.035em; }
 .karaoke-word.is-active { color: var(--gold); background: var(--gold-wash); box-shadow: 0 3px 0 var(--gold); }
+.karaoke-phrase.is-active { background: var(--gold-wash); border-radius: 7px; box-decoration-break: clone; -webkit-box-decoration-break: clone; text-decoration: underline dashed var(--gold); text-underline-offset: .15em; }
 .scene-card { display: grid; grid-template-columns: minmax(220px,1fr) minmax(300px,44%); align-items: center; gap: 30px; flex: 0 0 auto; min-height: 208px; padding: 0 32px 20px; }
 .scene-copy { padding: 10px 0 10px 22px; border-left: 2px solid color-mix(in srgb, var(--gold) 65%, var(--line)); }
 .scene-copy h2 { color: var(--gold); font-size: 31px; font-weight: 700; letter-spacing: -.03em; margin: 0 0 5px; line-height: 1.15; }
