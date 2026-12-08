@@ -1,304 +1,412 @@
 {
+  "schemaVersion": 1,
+  "project": "english_practice",
+  "releaseId": "english-pimsleur-level1-981e1d4efcf6",
+  "scope": "Pimsleur Level I, 30 lessons",
+  "sourceReleaseId": "english-pilot-v1-578bd2cb7a6b",
+  "sourceRevision": "sha256:578bd2cb7a6b36439bd6765152dc378ad0b94b883756ed60b486f5e896fbe116",
+  "sourceOperatorAcceptance": false,
+  "humanListeningVerified": false,
+  "projectionRevision": "sha256:981e1d4efcf685c4a53ee8c89ccb65800cecad6f6dbcfbfb007c01ec252cb010",
+  "publicationAuthority": "Portfolio release",
+  "lessonRevision": "pimsleur-i-01-v1-observer-b4eb11f612c3",
+  "lessonRevisions": {
+    "pimsleur-i-01": "pimsleur-i-01-v1-observer-b4eb11f612c3",
+    "pimsleur-i-02": "pimsleur-i-02-v1-26c78350e61d",
+    "pimsleur-i-03": "pimsleur-i-03-v1-62a72220577d",
+    "pimsleur-i-04": "pimsleur-i-04-v1-30bf61e8df62",
+    "pimsleur-i-05": "pimsleur-i-05-v1-474df3a0636c",
+    "pimsleur-i-06": "pimsleur-i-06-v1-cc7ab9417887",
+    "pimsleur-i-07": "pimsleur-i-07-v1-651123c6bb34",
+    "pimsleur-i-08": "pimsleur-i-08-v1-59f520411d71",
+    "pimsleur-i-09": "pimsleur-i-09-v1-c2ee325d3db3",
+    "pimsleur-i-10": "pimsleur-i-10-v1-988bd28e366a",
+    "pimsleur-i-11": "pimsleur-i-11-v1-7f4a3dab9d96",
+    "pimsleur-i-12": "pimsleur-i-12-v1-75fdc98e6226",
+    "pimsleur-i-13": "pimsleur-i-13-v1-af811cbf9213",
+    "pimsleur-i-14": "pimsleur-i-14-numeric-draft-62d36a66f754",
+    "pimsleur-i-15": "pimsleur-i-15-v1-b424329a3a6c",
+    "pimsleur-i-16": "pimsleur-i-16-reviewed-lexical-draft-68e7fc723f16",
+    "pimsleur-i-17": "pimsleur-i-17-v1-d639da51d36d",
+    "pimsleur-i-18": "pimsleur-i-18-reviewed-lexical-draft-9db44c9412c6",
+    "pimsleur-i-19": "pimsleur-i-19-v1-96fb2410705d",
+    "pimsleur-i-20": "pimsleur-i-20-v1-d1bef337c182",
+    "pimsleur-i-21": "pimsleur-i-21-caption-r1-0e86d95ea207",
+    "pimsleur-i-22": "pimsleur-i-22-v1-0ff2e346e264",
+    "pimsleur-i-23": "pimsleur-i-23-v1-ffa146590379",
+    "pimsleur-i-24": "pimsleur-i-24-v1-090e8ca01f6d",
+    "pimsleur-i-25": "pimsleur-i-25-v1-31db97fe32fc",
+    "pimsleur-i-26": "pimsleur-i-26-v1-c93b7e2b3f14",
+    "pimsleur-i-27": "pimsleur-i-27-v1-78ca359ef06f",
+    "pimsleur-i-28": "pimsleur-i-28-v1-a6ce4afa2e55",
+    "pimsleur-i-29": "pimsleur-i-29-v1-8f4a0a0ffb46",
+    "pimsleur-i-30": "pimsleur-i-30-v1-e2fe7d2cd842"
+  },
   "files": [
     {
-      "bytes": 4385,
       "path": "assets/fonts/OFL.txt",
-      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+      "bytes": 4385
     },
     {
-      "bytes": 8392,
       "path": "assets/fonts/nunito-cyrillic.woff2",
-      "sha256": "e512f2d7c9fe062b1acf8f6ea64d4bfd89a77d26728150977627e445c7b6e937"
+      "sha256": "e512f2d7c9fe062b1acf8f6ea64d4bfd89a77d26728150977627e445c7b6e937",
+      "bytes": 8392
     },
     {
-      "bytes": 16476,
       "path": "assets/fonts/nunito-latin.woff2",
-      "sha256": "6d1626aac658786e37e78e0adce3ffffddbd75abc923d72e45a7168bd80053da"
+      "sha256": "6d1626aac658786e37e78e0adce3ffffddbd75abc923d72e45a7168bd80053da",
+      "bytes": 16476
     },
     {
-      "bytes": 179044,
       "path": "assets/little.webp",
-      "sha256": "f384f85c3da0b79061db9368c42af9863442fd00c0eb9da53460072f46f8f701"
+      "sha256": "f384f85c3da0b79061db9368c42af9863442fd00c0eb9da53460072f46f8f701",
+      "bytes": 179044
     },
     {
-      "bytes": 154022,
       "path": "assets/understand.webp",
-      "sha256": "f45287a1d395f5c526db862b23d386b207d9bc7d68db644b2d0914d11d401481"
+      "sha256": "f45287a1d395f5c526db862b23d386b207d9bc7d68db644b2d0914d11d401481",
+      "bytes": 154022
     },
     {
-      "bytes": 1010,
       "path": "catalog.json",
-      "sha256": "b3861e4e1526f12df3ab6b05b205511a13bac40c984a21c2e85ad413b284a3be"
+      "sha256": "28756197b8f3b40b3f9d11e95e796dd102d2d4879dcbaa4f59b61a968aa615e4",
+      "bytes": 13118
     },
     {
-      "bytes": 9459,
-      "path": "gallery.html",
-      "sha256": "e7027043e21272a0b38d60c59c42f9332ecd68f0c6bc8bcb2383ab1cbea5c7ac"
-    },
-    {
-      "bytes": 404186,
-      "path": "gallery/assets/miss/frame-00.png",
-      "sha256": "8968b0483de8f124853d6cc6f23ee5eec03cae3e47003b87bf83691347f97859"
-    },
-    {
-      "bytes": 403500,
-      "path": "gallery/assets/miss/frame-01.png",
-      "sha256": "799439b1bdef3d93bbde99b27e04b0aad96428cca41e7c4665f2e4af0e073527"
-    },
-    {
-      "bytes": 404597,
-      "path": "gallery/assets/miss/frame-02.png",
-      "sha256": "8963b53ae90fc8e67b4636a1d1ecd33f8f3192211ffb2b737c373dfaa4628cab"
-    },
-    {
-      "bytes": 403993,
-      "path": "gallery/assets/miss/frame-03.png",
-      "sha256": "5debf801f92cbc0352a7c5370803b5860826c36a9c931d60adba895ab2191877"
-    },
-    {
-      "bytes": 1836954,
-      "path": "gallery/assets/miss/picture.png",
-      "sha256": "8f2c49ffa8a4161d9c10907b5764e3faa650d3c6148d38f89d78923dfe2bba4e"
-    },
-    {
-      "bytes": 128720,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-000.png",
-      "sha256": "8e69ce63cb03291c11a6be6ecf53eb14eff37010158d417c5dbd51674fd2df70"
-    },
-    {
-      "bytes": 128847,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-001.png",
-      "sha256": "4653163b844927e65c0290504851a5cbabb7e45977457d30415df8cf0af32816"
-    },
-    {
-      "bytes": 130499,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-002.png",
-      "sha256": "1e690f7f4d77ecb0b5729d772ac204e1915855f74c2f65bfb491275dbf152a77"
-    },
-    {
-      "bytes": 134681,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-003.png",
-      "sha256": "e006a2f0f11c11f285c7ebb725581d1568972049d08a619e7691ffd571acb910"
-    },
-    {
-      "bytes": 135608,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-004.png",
-      "sha256": "01f83e0b970d5ba36440c409ab99c8129b5c54eb95fc7594c4269f1c22bb33f7"
-    },
-    {
-      "bytes": 126515,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-005.png",
-      "sha256": "d482d0e4dc3492ccc26e56a477f38d9a21b292e25fbf60237581ed79e2815e71"
-    },
-    {
-      "bytes": 126089,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-006.png",
-      "sha256": "cdc41302ff05b615ba344c9fca54e56c347736d815e5e4cd866b8490e95117be"
-    },
-    {
-      "bytes": 128869,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-007.png",
-      "sha256": "ead63156923350e22cf970c9f2f3f8651a2ff1a8b6dc76b2d0685456894b58b9"
-    },
-    {
-      "bytes": 126300,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-008.png",
-      "sha256": "4afec29e2e582d789aaf4f9ba5a11ca6dcf872b081bf786c7a5d1272da9a4059"
-    },
-    {
-      "bytes": 127195,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-009.png",
-      "sha256": "29401351ce0e81043b2193bf8a7c82c9228083cf0cc8a735b77fcf4fecfbab42"
-    },
-    {
-      "bytes": 125208,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-010.png",
-      "sha256": "38dea5f7656a04cf3e24a955995d2c4f31e0427eeeb37f764efacfe385e779ea"
-    },
-    {
-      "bytes": 129434,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-011.png",
-      "sha256": "e9f880cb612299d6af5486356a3b287640cd36386d9f30b175c5731b4d4ca7cc"
-    },
-    {
-      "bytes": 126260,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-012.png",
-      "sha256": "cdecbd5d2993aacfddf233f16325270de995273277e4dfd4b1f761bce5d8ba67"
-    },
-    {
-      "bytes": 127501,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-013.png",
-      "sha256": "341ea3ecbd4583e7849af26a4a41dab4f09665acb9efde32f939a1a98dec645a"
-    },
-    {
-      "bytes": 127453,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-014.png",
-      "sha256": "0b1fa1d48c060713a7691f892c0ea8380652099b783cab0d4e57f5b0678f87f6"
-    },
-    {
-      "bytes": 127174,
-      "path": "gallery/assets/registered/608fcd368a880daa3871c9d0e6b9549e3fe6a2d9eee43c7d151d70aba875d4f0/frame-015.png",
-      "sha256": "865f0788400d06416eeed4afdcb3d2b11dd3a4b097f4c3f3884adc45bddf6fdf"
-    },
-    {
-      "bytes": 13660,
-      "path": "gallery/catalog.json",
-      "sha256": "809187dc524e37aa733edf5a926fa1124f5ced2c0e65b27867ee3dbc5abc0bdc"
-    },
-    {
-      "bytes": 7060,
-      "path": "gallery/gallery.css",
-      "sha256": "b72e5e9ff34e02a0d5ff5d885252627aa67e9a9680d928e47a6793715145a4cd"
-    },
-    {
-      "bytes": 21700,
-      "path": "gallery/gallery.js",
-      "sha256": "d319cc71123c7d9503affe049daf6a607ed6a3c2f8fd15b325590535cee4b7d7"
-    },
-    {
-      "bytes": 2106,
-      "path": "handoff.css",
-      "sha256": "9e3e28a2b2fcda92ce0ad0d6b6c3f32d1c562f79a071c91f121b35d4e3ee8de5"
-    },
-    {
-      "bytes": 16703,
       "path": "home.css",
-      "sha256": "76c3e2e1c2bcfb9629619ebaf1d10488bb6972f27159acb7803b91a58085c5be"
+      "sha256": "76c3e2e1c2bcfb9629619ebaf1d10488bb6972f27159acb7803b91a58085c5be",
+      "bytes": 16703
     },
     {
-      "bytes": 13714,
       "path": "home.js",
-      "sha256": "e1cdbe7c2a846baac8e65335c924a7650198222ebd2e5978856e76631d89d81d"
+      "sha256": "e1cdbe7c2a846baac8e65335c924a7650198222ebd2e5978856e76631d89d81d",
+      "bytes": 13714
     },
     {
-      "bytes": 8980,
       "path": "index.html",
-      "sha256": "97b5b592edb5d6ff4f703c007816030548ac9e8b4c7b4897c65051776ea2b4fb"
+      "sha256": "24a4ca76a2ae1a97cc4c64c554a047c51e636f59ae1f7ad8cd6ee6d38b4c0b02",
+      "bytes": 8887
     },
     {
-      "bytes": 1084,
-      "path": "lab-host.js",
-      "sha256": "e5b3e905f905ad12350b72d12eb64523e7fc96f5004441f576d7a8559e9b7915"
-    },
-    {
-      "bytes": 3405,
-      "path": "lab.html",
-      "sha256": "720ed4e255e515fd0201f22ca7a1678f2605a343ff1f886f5817ff5eb6b98d53"
-    },
-    {
-      "bytes": 23912,
       "path": "lesson.css",
-      "sha256": "3b9804938209cee63c074363076ec1fc4dd0b888032139bf30f4215e787f0b7b"
+      "sha256": "e635aa032e58a3748e28de556bf2e80cda9349ee8b08ed2d9146aa8aa8493be0",
+      "bytes": 24103
     },
     {
-      "bytes": 13623,
       "path": "lesson.html",
-      "sha256": "17d760a17f46d3532a77807bd608178f9cf6599962d0ccd867b0b5e99032100e"
+      "sha256": "d934137e1228891a4bb8daf88896af483b9c851beb8f8c5cd387e82b6bdc052e",
+      "bytes": 13509
     },
     {
-      "bytes": 349249,
-      "path": "lessons/demo/audio.mp3",
-      "sha256": "f1145b5fbd23760cebb8658f2139c26cde4bdfb06919556e9f1c3d310f4f13ee"
-    },
-    {
-      "bytes": 5104,
-      "path": "lessons/demo/lesson.json",
-      "sha256": "be1dde75c0c872fe3544cc5dcfc6104e47692ec2d2c6d1e5988919396ae5fba6"
-    },
-    {
-      "bytes": 7089844,
       "path": "lessons/pimsleur-i-01/audio.mp3",
-      "sha256": "6c5a74812fa0944ff332c07df9d599522ba07cff091fc4c6825bae7270077ce8"
+      "sha256": "6c5a74812fa0944ff332c07df9d599522ba07cff091fc4c6825bae7270077ce8",
+      "bytes": 7089844
     },
     {
-      "bytes": 378075,
       "path": "lessons/pimsleur-i-01/lesson.json",
-      "sha256": "190ea61ca2ddc2bc737eb4d41f6bf9ec0541fca784ec6e03ce48dc61c8179b1b"
+      "sha256": "b091d82b245a0ff572a35278852b5113d07ad046addd85dfa7595f776959ae02",
+      "bytes": 386655
     },
     {
-      "bytes": 7101756,
       "path": "lessons/pimsleur-i-02/audio.mp3",
-      "sha256": "4e2c5b39ab5082e7ed0305ea10060a6b06f813472d2a0f6e02c184b18d5e1f98"
+      "sha256": "4e2c5b39ab5082e7ed0305ea10060a6b06f813472d2a0f6e02c184b18d5e1f98",
+      "bytes": 7101756
     },
     {
-      "bytes": 355531,
       "path": "lessons/pimsleur-i-02/lesson.json",
-      "sha256": "c06a2755416301ee7b77d29bcb4c1feefb11180f5ab792a0ad67764f32fbc530"
+      "sha256": "c06a2755416301ee7b77d29bcb4c1feefb11180f5ab792a0ad67764f32fbc530",
+      "bytes": 355531
     },
     {
-      "bytes": 23578,
-      "path": "mnemonics/draw/case.json",
-      "sha256": "ef76f250055af17ee55e75c9f40ba18119fe358e6cd1f83ef3a3fe5441d91f79"
+      "path": "lessons/pimsleur-i-03/audio.mp3",
+      "sha256": "f31f4091d494aeb7771b7528aa3bf0f97487e6106942841ad3344e00f83c27e7",
+      "bytes": 7013880
     },
     {
-      "bytes": 3586,
-      "path": "mnemonics/draw/draw-en-us.mp3",
-      "sha256": "68d083d64ca854c02cd50cbb1661f6185de442b508914dec5dd25eb49e7477fd"
+      "path": "lessons/pimsleur-i-03/lesson.json",
+      "sha256": "3c1d97d45e26bcf44e4662c952686459dbed596e9c130ce3915401eb5272b05f",
+      "bytes": 364428
     },
     {
-      "bytes": 9321,
-      "path": "mnemonics/draw/index.html",
-      "sha256": "8ca1b62f6ab5075b0cee5a6932d9bea7280fcb8fd33d060df7ebe3ccb16118b0"
+      "path": "lessons/pimsleur-i-04/audio.mp3",
+      "sha256": "43c17a6f3a0c8fb2d6497d760854e40020a289d4873dfd3014cdc37c3869f9ce",
+      "bytes": 7033524
     },
     {
-      "bytes": 6949,
-      "path": "mnemonics/draw/lab.css",
-      "sha256": "553ae18ebc7f64e33536d7a9af5e7bfcf8b1cbf85d9f20cf51011a8a2a38fef2"
+      "path": "lessons/pimsleur-i-04/lesson.json",
+      "sha256": "6ed7a72c8a5ac44eb2ec4595a49113fc229b889b1f007da326451f34a71e25f5",
+      "bytes": 371147
     },
     {
-      "bytes": 12081,
-      "path": "mnemonics/draw/lab.js",
-      "sha256": "1ebc1247f0483cfd4704229e057916e8cc37c84635da1f8ac4946f0f5be1d580"
+      "path": "lessons/pimsleur-i-05/audio.mp3",
+      "sha256": "730a167060eaa9022763f25ff63b6c83d09377959bd9cfa1b34a205e53d4ec63",
+      "bytes": 7069782
     },
     {
-      "bytes": 4345,
-      "path": "mnemonics/draw/picture.svg",
-      "sha256": "29c104895196d919a555fd77803672048c75958ff4155ba2e3e4c6a06c981910"
+      "path": "lessons/pimsleur-i-05/lesson.json",
+      "sha256": "73c74dcac8acd4412195eb9c01852d688510394f8ec36355874580253741dc01",
+      "bytes": 363576
     },
     {
-      "bytes": 2038,
+      "path": "lessons/pimsleur-i-06/audio.mp3",
+      "sha256": "94f24e76cf43c6d7e8ba61e7211051451e059b11f3e73c058e08307071cf5a0a",
+      "bytes": 7061736
+    },
+    {
+      "path": "lessons/pimsleur-i-06/lesson.json",
+      "sha256": "7847f13214aaaa4e6a46d723c0c3b9198b5034ac2e7face05a10f228a25f6dd2",
+      "bytes": 370060
+    },
+    {
+      "path": "lessons/pimsleur-i-07/audio.mp3",
+      "sha256": "40838536733b00a58525c9cc75883c9aca4eb070790e2779b9af834a6db6b80d",
+      "bytes": 7069782
+    },
+    {
+      "path": "lessons/pimsleur-i-07/lesson.json",
+      "sha256": "68ab0b58bd2e11ab781b44e75f20abe66bf6d4675db6f980bc25112a502c52c9",
+      "bytes": 471011
+    },
+    {
+      "path": "lessons/pimsleur-i-08/audio.mp3",
+      "sha256": "220c2de588fdece0a257d1a3e4877ad17432a88205f45d71cfea23b52564a74d",
+      "bytes": 7069573
+    },
+    {
+      "path": "lessons/pimsleur-i-08/lesson.json",
+      "sha256": "cc4f25bbfc9ca656e1b0b73eda7abba385137702a1239cf182d017c671dfb5ab",
+      "bytes": 485464
+    },
+    {
+      "path": "lessons/pimsleur-i-09/audio.mp3",
+      "sha256": "0a29de23462d7492a08febe1f3e18fcfa2322f6ffcc667752e8c8bc2e6311841",
+      "bytes": 7147523
+    },
+    {
+      "path": "lessons/pimsleur-i-09/lesson.json",
+      "sha256": "94467594f62ecdfbb36d9cfeb726ec1ef1fda40245b7f43492aac21c122f1d0b",
+      "bytes": 333308
+    },
+    {
+      "path": "lessons/pimsleur-i-10/audio.mp3",
+      "sha256": "4f9f4c821bcf22c295ef5343ae27c3aaa53289c0390c05df0182ec117db22393",
+      "bytes": 7196215
+    },
+    {
+      "path": "lessons/pimsleur-i-10/lesson.json",
+      "sha256": "f6af1d6d12871f3ea5e30dccb85516616366414ba6fef4b645455838849cc9e4",
+      "bytes": 402102
+    },
+    {
+      "path": "lessons/pimsleur-i-11/audio.mp3",
+      "sha256": "daeba1c8cceb57dc7fdb0347625bf8f7b04e67a52b8bfd6770be2389b88a06dd",
+      "bytes": 7207604
+    },
+    {
+      "path": "lessons/pimsleur-i-11/lesson.json",
+      "sha256": "c9376dfd7e5c761a7ac85cb694ca309ece84d4599f1b4f2a29cae3b56c65f302",
+      "bytes": 519514
+    },
+    {
+      "path": "lessons/pimsleur-i-12/audio.mp3",
+      "sha256": "59653c25bc96938a34815385be5751d42e6a14fc9b6aac7d7e722cd56efee87e",
+      "bytes": 7210321
+    },
+    {
+      "path": "lessons/pimsleur-i-12/lesson.json",
+      "sha256": "a8e86a4abbed94e8bd392dd825effd993ee795a26d778fade53d2f38ccbdb296",
+      "bytes": 485454
+    },
+    {
+      "path": "lessons/pimsleur-i-13/audio.mp3",
+      "sha256": "e3d38b10316a0bd6ac3c4d19f37b3835ded60f94edb8277ce71a80fb4962ea96",
+      "bytes": 7191408
+    },
+    {
+      "path": "lessons/pimsleur-i-13/lesson.json",
+      "sha256": "09a41f088b2418d18e3a2bf813651a927f28cec3dc2f9dccf4470e97ffe05ba0",
+      "bytes": 482723
+    },
+    {
+      "path": "lessons/pimsleur-i-14/audio.mp3",
+      "sha256": "12531179b035163fbdadb90c13518d6a17cd204f81f61816c567e46d10a5eb2e",
+      "bytes": 7206037
+    },
+    {
+      "path": "lessons/pimsleur-i-14/lesson.json",
+      "sha256": "9d254b4b2ba26bfcf7f3f9f55b65163925cf8dca52269b6a96ffcdc8ce778530",
+      "bytes": 406240
+    },
+    {
+      "path": "lessons/pimsleur-i-15/audio.mp3",
+      "sha256": "d1f9994243482b426386279793fbd884240d1a85390c05d44d9b2ca8359bbb79",
+      "bytes": 7207082
+    },
+    {
+      "path": "lessons/pimsleur-i-15/lesson.json",
+      "sha256": "1444820857938179c45f37f6c80ca16a30eff59a921a3bbd29f1b67ac1406137",
+      "bytes": 539655
+    },
+    {
+      "path": "lessons/pimsleur-i-16/audio.mp3",
+      "sha256": "59f43bbf4c7d1ec2f6c1d5f1d7fb3a71c9cf33deb1ec26c03b0d0b36fc4b5cf4",
+      "bytes": 7196633
+    },
+    {
+      "path": "lessons/pimsleur-i-16/lesson.json",
+      "sha256": "f1fe3cf5bb39340a7521ddb3bdd0c790436b05c4d97468b45613c74beedf6b5d",
+      "bytes": 617413
+    },
+    {
+      "path": "lessons/pimsleur-i-17/audio.mp3",
+      "sha256": "3738e5653a58c7e1a51705fad0e2b3af0ced99d6930b83fb396af58469ece43b",
+      "bytes": 7208649
+    },
+    {
+      "path": "lessons/pimsleur-i-17/lesson.json",
+      "sha256": "9a8cf2d256fe0a791daacdebc1d286d2d6f5e861211609d21e26358875818951",
+      "bytes": 532264
+    },
+    {
+      "path": "lessons/pimsleur-i-18/audio.mp3",
+      "sha256": "6def2aed64ef41631bcb41862bd8e9538d0732b95dd087748cffefd0a4a990da",
+      "bytes": 7148881
+    },
+    {
+      "path": "lessons/pimsleur-i-18/lesson.json",
+      "sha256": "22abbf515b7db05de829193a9ab21bb2726521672525d22fc7d98dc5fd414e6c",
+      "bytes": 480714
+    },
+    {
+      "path": "lessons/pimsleur-i-19/audio.mp3",
+      "sha256": "c2a569337ad4defd8cec1bd8aab3e8cca9a027421ca486cb9babbe9b105dc03c",
+      "bytes": 7190468
+    },
+    {
+      "path": "lessons/pimsleur-i-19/lesson.json",
+      "sha256": "30494a18a28b71b1d995ca80eb8c68f4c739094ee639aa864515ce096f277fe9",
+      "bytes": 419470
+    },
+    {
+      "path": "lessons/pimsleur-i-20/audio.mp3",
+      "sha256": "8670d313e00b15edd6e6a2e8c4ca4fa3c99c60d82cd89f5c8cb3e70db9b032be",
+      "bytes": 7193080
+    },
+    {
+      "path": "lessons/pimsleur-i-20/lesson.json",
+      "sha256": "dc8f21fd11fb2fcc864b5ddb55cfc44d230b1178a507e9be387be28605252308",
+      "bytes": 433596
+    },
+    {
+      "path": "lessons/pimsleur-i-21/audio.mp3",
+      "sha256": "16c695845dadc4ccfb6b097546756976a1ae7a50942b8c743b65ad5c2deecf7f",
+      "bytes": 7190468
+    },
+    {
+      "path": "lessons/pimsleur-i-21/lesson.json",
+      "sha256": "4db85c1cce328efe4793715b467beeff37596b026b12c4cd1534ea09c1cd4c08",
+      "bytes": 480845
+    },
+    {
+      "path": "lessons/pimsleur-i-22/audio.mp3",
+      "sha256": "015b273fa83ad63d8f381aa4ed48155c75a5d832ff7cf850cf27f16b898653e0",
+      "bytes": 7206977
+    },
+    {
+      "path": "lessons/pimsleur-i-22/lesson.json",
+      "sha256": "8792f4cc6cf63bf4630c5daf2190e491ccb08bbe036be41be196250fb39d8858",
+      "bytes": 519961
+    },
+    {
+      "path": "lessons/pimsleur-i-23/audio.mp3",
+      "sha256": "9dc2ed13838e4e20d03b87c5d28bdcce20435ac1e8be4fefd1f8720e7a679db4",
+      "bytes": 7141253
+    },
+    {
+      "path": "lessons/pimsleur-i-23/lesson.json",
+      "sha256": "1b888ed9a41d033ea2d2220b693bd8278485dc73a13b93c5006ae4cbd6cfc4a8",
+      "bytes": 496308
+    },
+    {
+      "path": "lessons/pimsleur-i-24/audio.mp3",
+      "sha256": "e019b15af7be3010add736b2461b451994dd891c572d0a502f07b0a1265f860f",
+      "bytes": 7197260
+    },
+    {
+      "path": "lessons/pimsleur-i-24/lesson.json",
+      "sha256": "94648216a371990d15169229a3356e63402eaf746e56a92d8ffb0d27d07c5414",
+      "bytes": 458733
+    },
+    {
+      "path": "lessons/pimsleur-i-25/audio.mp3",
+      "sha256": "5f16c8f430d3fbbb7791bff1d5dc1fd72191aadd59c8309c56ef0e95c702a64e",
+      "bytes": 7205096
+    },
+    {
+      "path": "lessons/pimsleur-i-25/lesson.json",
+      "sha256": "1683d07ed11e6de298d5583abac6ba4a9e09498ca80ae6d776f871b65f2391bb",
+      "bytes": 479663
+    },
+    {
+      "path": "lessons/pimsleur-i-26/audio.mp3",
+      "sha256": "b8472d09eba46c37553d4c65e35613eaac48a99d540fac3f915dd5ca6857ee5d",
+      "bytes": 7200081
+    },
+    {
+      "path": "lessons/pimsleur-i-26/lesson.json",
+      "sha256": "a4cb591d81b88f1de9ce497607f39b024e785f8095808b7b1ad4ebde4a10d68e",
+      "bytes": 439479
+    },
+    {
+      "path": "lessons/pimsleur-i-27/audio.mp3",
+      "sha256": "053f2e4a791d479136b281affc125cb20c1418863c4804b8745d50537a54026e",
+      "bytes": 7268417
+    },
+    {
+      "path": "lessons/pimsleur-i-27/lesson.json",
+      "sha256": "3fb95873c0a00558dd395c00720a93ab628d6be476912940cf75ca4d0a8da82c",
+      "bytes": 546052
+    },
+    {
+      "path": "lessons/pimsleur-i-28/audio.mp3",
+      "sha256": "7c985745f9af2ef8d8c7624fec5b81d3157a7fda837a9d218711c0426e6f3f61",
+      "bytes": 7130700
+    },
+    {
+      "path": "lessons/pimsleur-i-28/lesson.json",
+      "sha256": "138cbe07e05835cc2986d3759d93c90c21573f510950b61255a6d88dcee24f02",
+      "bytes": 419094
+    },
+    {
+      "path": "lessons/pimsleur-i-29/audio.mp3",
+      "sha256": "ff4236749d58abbb3c8063a2369e092e980ff8b2ef53c4b52c287f15b06fa415",
+      "bytes": 7160375
+    },
+    {
+      "path": "lessons/pimsleur-i-29/lesson.json",
+      "sha256": "ce5db204b0d5a56786005ec5c980b34993949279997b4bcd0f5b73f71dbd9fc1",
+      "bytes": 454457
+    },
+    {
+      "path": "lessons/pimsleur-i-30/audio.mp3",
+      "sha256": "465a023367b7e83f58125e068989192d56f0e7dd6b85fb6384a1a5cc171e248c",
+      "bytes": 7179810
+    },
+    {
+      "path": "lessons/pimsleur-i-30/lesson.json",
+      "sha256": "5de8ead82b1449c40cb4d6c41dc064534e84bdc2dfb960ce690e05f9c825fdf5",
+      "bytes": 387796
+    },
+    {
       "path": "player.css",
-      "sha256": "b1a2ac4f42164c99ea45b8508969d61d6be0758affd9ce99001d00374b0cf6e1"
+      "sha256": "b1a2ac4f42164c99ea45b8508969d61d6be0758affd9ce99001d00374b0cf6e1",
+      "bytes": 2038
     },
     {
-      "bytes": 44512,
       "path": "player.js",
-      "sha256": "1d6bcaaf0dccc5c5b741bb64ab648b14aebbea6a912d49f8a8ae3d5904017188"
-    },
-    {
-      "bytes": 7028,
-      "path": "progress-core.js",
-      "sha256": "1d71c156be31410c7b4db5c7ed11e23ceab1d89fae6b8a65967a00727dc9ec7a"
-    },
-    {
-      "bytes": 4020,
-      "path": "progress-receiver.js",
-      "sha256": "5b0576a919d8c45a1aad79320bdfc11fa0f91c04fe93c7709460fe260b95f320"
-    },
-    {
-      "bytes": 15980,
-      "path": "progress.html",
-      "sha256": "14518e67ddf786969061a1251dbd2abdc624eb87cbb5231627ee338e0fa4c0a0"
-    },
-    {
-      "bytes": 4076,
-      "path": "transfer.html",
-      "sha256": "b6e4c545ab25af18f5f7316ef5ead886d47d2af3e7caf65783ffdb2be0d08b2a"
+      "sha256": "8d0544220b97fcc397957982dd95873be00124375b25c4fc2358c5d38ba7f56f",
+      "bytes": 2430567
     }
-  ],
-  "humanListeningVerified": false,
-  "lessonRevision": "pimsleur-i-01-v1-3154bd9e80ed",
-  "lessonRevisions": {
-    "pimsleur-i-01": "pimsleur-i-01-v1-3154bd9e80ed",
-    "pimsleur-i-02": "pimsleur-i-02-v1-26c78350e61d"
-  },
-  "project": "english_practice",
-  "projectionRevision": "sha256:01235cea0b32cdb2f238911a44a16c21e1759345397004951366ed361a992da2",
-  "publicationAuthority": "owning Portfolio release approval receipt",
-  "releaseId": "english-portfolio-composition-01235cea0b32",
-  "schemaVersion": 1,
-  "scope": "Portfolio UI composition; accepted lesson identities unchanged",
-  "sourceOperatorAcceptance": false,
-  "sourceReleaseId": "english-pilot-v1-ac05d0c78459",
-  "sourceRevision": "sha256:ac05d0c78459f775a2b0e9165ff8c6cb7c77e5195f86eaa98856f67bff802214"
+  ]
 }

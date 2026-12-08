@@ -4,7 +4,8 @@
   "title": "Урок 1",
   "progressCompatibleRevisions": [
     "pimsleur-i-01-v1-1989115db813",
-    "pimsleur-i-01-v1-ec8c7781a890"
+    "pimsleur-i-01-v1-ec8c7781a890",
+    "pimsleur-i-01-v1-3154bd9e80ed"
   ],
   "subtitle": "Первое знакомство",
   "course": "Пимслер · Уровень I",
@@ -16,7 +17,36 @@
     "audioSha256": "6c5a74812fa0944ff332c07df9d599522ba07cff091fc4c6825bae7270077ce8",
     "documentSha256": "1d2bc456b6c957b28c4ae47d0806626949af97e586de7786b27fd6497d6dc720",
     "transcriptSha256": "988da4c84291f71efc4423b0497c19406126f243c520f3ad6ecbcd3ea45e515a",
-    "overridesSha256": "0966ba453d039db45ad7d64b8bcd1299a3c659fa07b6eea11587c94a45ec19ea"
+    "overridesSha256": "0966ba453d039db45ad7d64b8bcd1299a3c659fa07b6eea11587c94a45ec19ea",
+    "i01UnmatchedSourceObserver": {
+      "schema": "pimsleur.i01.unmatched-source-observer.v1",
+      "lessonId": "pimsleur-i-01",
+      "baseLessonSha256": "190ea61ca2ddc2bc737eb4d41f6bf9ec0541fca784ec6e03ce48dc61c8179b1b",
+      "baseRevision": "pimsleur-i-01-v1-3154bd9e80ed",
+      "sourceBindings": {
+        "audioSha256": "6c5a74812fa0944ff332c07df9d599522ba07cff091fc4c6825bae7270077ce8",
+        "documentSha256": "1d2bc456b6c957b28c4ae47d0806626949af97e586de7786b27fd6497d6dc720",
+        "transcriptSha256": "988da4c84291f71efc4423b0497c19406126f243c520f3ad6ecbcd3ea45e515a",
+        "overridesSha256": "0966ba453d039db45ad7d64b8bcd1299a3c659fa07b6eea11587c94a45ec19ea"
+      },
+      "observerIds": [
+        "u0032",
+        "u0232"
+      ],
+      "sourceCount": 369,
+      "timedOriginalSourceCount": 367,
+      "untimedOriginalSourceCount": 2,
+      "addedAudioIdentityCount": 10,
+      "timedPhraseCount": 428,
+      "timedBlockCount": 17,
+      "audioRange": null,
+      "wordTimingClaim": false,
+      "sourceOrdinalClaim": false,
+      "absoluteAbsenceClaim": false,
+      "scope": "original-source-visibility-only",
+      "acousticReviewChanged": false,
+      "admissionChanged": false
+    }
   },
   "quality": {
     "alignmentStatus": "machine_aligned",
@@ -4851,7 +4881,7 @@
       "sourceUtteranceId": "u0107",
       "blockId": "b06",
       "start": 431.413,
-      "end": 432.0,
+      "end": 432,
       "text": "Sir",
       "language": "en",
       "kind": "model",
@@ -4862,7 +4892,7 @@
         {
           "text": "Sir",
           "start": 431.413,
-          "end": 432.0,
+          "end": 432,
           "confidence": 0.1411
         }
       ],
@@ -17144,14 +17174,14 @@
           "start": 196.346,
           "end": 200.346,
           "phraseId": "u0055",
-          "displayUntil": 228.0,
+          "displayUntil": 228,
           "loop": true
         },
         {
           "start": 220.855,
           "end": 224.855,
           "phraseId": "u0064",
-          "displayUntil": 228.0,
+          "displayUntil": 228,
           "loop": true
         },
         {
@@ -17174,13 +17204,13 @@
           "start": 1031.725,
           "end": 1035.725,
           "phraseId": "u0221",
-          "displayUntil": 1063.0
+          "displayUntil": 1063
         },
         {
           "start": 1058.245,
           "end": 1062.245,
           "phraseId": "u0234",
-          "displayUntil": 1063.0
+          "displayUntil": 1063
         },
         {
           "start": 1073.365,
@@ -17190,5 +17220,285 @@
       ]
     }
   ],
-  "revision": "pimsleur-i-01-v1-3154bd9e80ed"
+  "revision": "pimsleur-i-01-v1-observer-b4eb11f612c3",
+  "sourceObserverRows": [
+    {
+      "id": "u0032",
+      "text": "Russian",
+      "language": "en",
+      "kind": "model",
+      "blockId": "b03",
+      "sourceLines": [
+        63
+      ],
+      "sourceUtteranceId": "u0032",
+      "sourceText": "Russian",
+      "audioRange": null,
+      "wordTimingClaim": false,
+      "sourceOrdinalClaim": false,
+      "absoluteAbsenceClaim": false,
+      "state": "original_source_unlocalized",
+      "currentAlignmentDisposition": "unmatchedSourceUtteranceIds",
+      "note": "Исходная строка 63 сохранена. Текущая разметка не назначает ей отдельного аудиоинтервала. Соответствие повторов «Russian» строкам документа в этой группе не установлено однозначно."
+    },
+    {
+      "id": "u0232",
+      "text": "Little",
+      "language": "en",
+      "kind": "model",
+      "blockId": "b11",
+      "sourceLines": [
+        511
+      ],
+      "sourceUtteranceId": "u0232",
+      "sourceText": "Little",
+      "audioRange": null,
+      "wordTimingClaim": false,
+      "sourceOrdinalClaim": false,
+      "absoluteAbsenceClaim": false,
+      "state": "original_source_unlocalized",
+      "currentAlignmentDisposition": "unmatchedSourceUtteranceIds",
+      "note": "Исходная строка 511 сохранена. Текущая разметка не назначает ей отдельного аудиоинтервала. Соответствие трёх строк «Little» двум локальным звучаниям в этой группе не установлено однозначно."
+    }
+  ],
+  "sourceObserverGroups": [
+    {
+      "id": "i01-b03-russian-source-context",
+      "blockId": "b03",
+      "observerIds": [
+        "u0032"
+      ],
+      "sourceRows": [
+        {
+          "id": "u0031",
+          "blockId": "b03",
+          "sourceLines": [
+            61
+          ],
+          "text": "Russian",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0032",
+          "blockId": "b03",
+          "sourceLines": [
+            63
+          ],
+          "text": "Russian",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0033",
+          "blockId": "b03",
+          "sourceLines": [
+            65
+          ],
+          "text": "Sian",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0034",
+          "blockId": "b03",
+          "sourceLines": [
+            67
+          ],
+          "text": "Sian",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0035",
+          "blockId": "b03",
+          "sourceLines": [
+            69
+          ],
+          "text": "Ru",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0036",
+          "blockId": "b03",
+          "sourceLines": [
+            71
+          ],
+          "text": "Ru",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0037",
+          "blockId": "b03",
+          "sourceLines": [
+            73
+          ],
+          "text": "Russian",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0038",
+          "blockId": "b03",
+          "sourceLines": [
+            75
+          ],
+          "text": "Russian",
+          "language": "en",
+          "kind": "model"
+        }
+      ],
+      "revealAfterPhraseId": "u0038",
+      "audioRangeForSourceRows": null,
+      "sourceOrdinalClaim": false,
+      "absoluteAbsenceClaim": false,
+      "note": "В исходнике восемь строк этой группы; текущая разметка содержит семь локальных звучаний. Соответствие повторов строкам неоднозначно."
+    },
+    {
+      "id": "i01-b11-little-source-context",
+      "blockId": "b11",
+      "observerIds": [
+        "u0232"
+      ],
+      "sourceRows": [
+        {
+          "id": "u0223",
+          "blockId": "b11",
+          "sourceLines": [
+            493
+          ],
+          "text": "a little",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0224",
+          "blockId": "b11",
+          "sourceLines": [
+            495
+          ],
+          "text": "L",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0225",
+          "blockId": "b11",
+          "sourceLines": [
+            497
+          ],
+          "text": "L",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0226",
+          "blockId": "b11",
+          "sourceLines": [
+            499
+          ],
+          "text": "Li",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0227",
+          "blockId": "b11",
+          "sourceLines": [
+            501
+          ],
+          "text": "Li",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0228",
+          "blockId": "b11",
+          "sourceLines": [
+            503
+          ],
+          "text": "Lit",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0229",
+          "blockId": "b11",
+          "sourceLines": [
+            505
+          ],
+          "text": "Lit",
+          "language": "en",
+          "kind": "fragment"
+        },
+        {
+          "id": "u0230",
+          "blockId": "b11",
+          "sourceLines": [
+            507
+          ],
+          "text": "Little",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0231",
+          "blockId": "b11",
+          "sourceLines": [
+            509
+          ],
+          "text": "Little",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0232",
+          "blockId": "b11",
+          "sourceLines": [
+            511
+          ],
+          "text": "Little",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0233",
+          "blockId": "b11",
+          "sourceLines": [
+            513
+          ],
+          "text": "A",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0234",
+          "blockId": "b11",
+          "sourceLines": [
+            515
+          ],
+          "text": "a little",
+          "language": "en",
+          "kind": "model"
+        },
+        {
+          "id": "u0235",
+          "blockId": "b11",
+          "sourceLines": [
+            517
+          ],
+          "text": "a little",
+          "language": "en",
+          "kind": "model"
+        }
+      ],
+      "revealAfterPhraseId": "u0235",
+      "audioRangeForSourceRows": null,
+      "sourceOrdinalClaim": false,
+      "absoluteAbsenceClaim": false,
+      "note": "В исходнике три строки Little внутри группы из тринадцати строк. Двум локальным звучаниям Little нельзя однозначно назначить все исходные строки."
+    }
+  ]
 }
