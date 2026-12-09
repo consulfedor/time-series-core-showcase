@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
   "project": "english_practice",
-  "releaseId": "english-pimsleur-level1-006df014913a",
-  "scope": "Pimsleur Level I, 30 lessons",
-  "sourceReleaseId": "english-pilot-v1-578bd2cb7a6b",
-  "sourceRevision": "sha256:578bd2cb7a6b36439bd6765152dc378ad0b94b883756ed60b486f5e896fbe116",
+  "releaseId": "english-pimsleur-31-3e5a98e28096",
+  "scope": "Pimsleur Level I:30 lessons; Level II:lesson01",
+  "sourceReleaseId": "english-successor-v1-a904a2d7e885",
+  "sourceRevision": "sha256:a904a2d7e8856bf1db455fab39ddc1e9136d79923e8c74582d7c6c60dc3d9410",
   "sourceOperatorAcceptance": false,
   "humanListeningVerified": false,
-  "projectionRevision": "sha256:006df014913a6e15f2e5df3cbbfb03f106f9ffa1f8e9547d7c1fa416c10c52bd",
+  "projectionRevision": "sha256:3e5a98e280969b8d9ee343c78599d89d2db6cf2c086474f2c12af1ee0e4b7497",
   "publicationAuthority": "Portfolio release",
+  "predecessorRelease": {
+    "releaseId": "english-pimsleur-level1-006df014913a",
+    "sha256": "3f42c5b6bbce9b9bfc18779041eddf67a4f0a222d77b38b13dd0e0b68cdeee93",
+    "bytes": 14457
+  },
   "lessonRevision": "pimsleur-i-01-v1-observer-b4eb11f612c3",
   "lessonRevisions": {
     "pimsleur-i-01": "pimsleur-i-01-v1-observer-b4eb11f612c3",
@@ -40,7 +45,8 @@
     "pimsleur-i-27": "pimsleur-i-27-v1-78ca359ef06f",
     "pimsleur-i-28": "pimsleur-i-28-v1-a6ce4afa2e55",
     "pimsleur-i-29": "pimsleur-i-29-v1-8f4a0a0ffb46",
-    "pimsleur-i-30": "pimsleur-i-30-v1-e2fe7d2cd842"
+    "pimsleur-i-30": "pimsleur-i-30-v1-e2fe7d2cd842",
+    "pimsleur-ii-01": "pimsleur-ii-01-38763514034512d0"
   },
   "files": [
     {
@@ -70,8 +76,8 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "28756197b8f3b40b3f9d11e95e796dd102d2d4879dcbaa4f59b61a968aa615e4",
-      "bytes": 13118
+      "sha256": "0a9f356daef17896e04217daea4c26d0461489f6afd41367422b7be471a553e6",
+      "bytes": 13548
     },
     {
       "path": "home.css",
@@ -95,7 +101,7 @@
     },
     {
       "path": "lesson.html",
-      "sha256": "86712ad691cbe007defdaa3a3a780fbbe1a6de09e5d9afce26a51d5776669459",
+      "sha256": "907146039068536483fc804a1458bf3e3ae54435b5d79c6c4aa4c95f61548e71",
       "bytes": 13509
     },
     {
@@ -399,14 +405,31 @@
       "bytes": 387796
     },
     {
+      "path": "lessons/pimsleur-ii-01/audio.mp3",
+      "sha256": "d20a58c30508e6a3c01d17b722767a50dc7f209e6792b9c2924cebb2f07256e6",
+      "bytes": 7555773
+    },
+    {
+      "path": "lessons/pimsleur-ii-01/lesson.json",
+      "sha256": "da889c191cdf2ffe2c18ed7f8494871bfeb8832662b1fe262d25eefa1a0aec3b",
+      "bytes": 770422
+    },
+    {
       "path": "player.css",
       "sha256": "b1a2ac4f42164c99ea45b8508969d61d6be0758affd9ce99001d00374b0cf6e1",
       "bytes": 2038
     },
     {
       "path": "player.js",
-      "sha256": "945a2a68a83d38e3d24247b2b0652ba4cc0124ff944e3d240f7962b43b9ddf94",
-      "bytes": 2431439
+      "sha256": "913e900e609546e1642227db5695287dd7785ff0055ac53979f11d4b7db1696f",
+      "bytes": 2432384
     }
-  ]
+  ],
+  "availableByLevel": {
+    "1": 30,
+    "2": 1,
+    "3": 0
+  },
+  "plannedLessonCount": 90,
+  "fullCoursePublished": false
 }

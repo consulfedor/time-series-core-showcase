@@ -369,6 +369,18 @@
       "number": 30,
       "progressCompatibleRevisions": [],
       "dataUrl": "./lessons/pimsleur-i-30/lesson.json"
+    },
+    {
+      "id": "pimsleur-ii-01",
+      "title": "Урок 1",
+      "subtitle": "Нью-Йорк, покупки и разговор о семье",
+      "course": "Пимслер · Уровень II",
+      "duration": 1887.9015,
+      "revision": "pimsleur-ii-01-38763514034512d0",
+      "level": 2,
+      "number": 1,
+      "progressCompatibleRevisions": [],
+      "dataUrl": "./lessons/pimsleur-ii-01/lesson.json"
     }
   ]
 }
