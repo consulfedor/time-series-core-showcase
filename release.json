@@ -79,7 +79,7 @@
     "english/catalog.json": "0a9f356daef17896e04217daea4c26d0461489f6afd41367422b7be471a553e6",
     "english/home.css": "76c3e2e1c2bcfb9629619ebaf1d10488bb6972f27159acb7803b91a58085c5be",
     "english/home.js": "e1cdbe7c2a846baac8e65335c924a7650198222ebd2e5978856e76631d89d81d",
-    "english/index.html": "24a4ca76a2ae1a97cc4c64c554a047c51e636f59ae1f7ad8cd6ee6d38b4c0b02",
+    "english/index.html": "18fcb50290b916987051b23d566c47750468276f79b7fcfeb2fb9df000125f60",
     "english/lesson.css": "fdabeb8b90167f2b0ed054c1f5685c8e7a21ad767d7a0e53fb2ba59ac39752d1",
     "english/lesson.html": "907146039068536483fc804a1458bf3e3ae54435b5d79c6c4aa4c95f61548e71",
     "english/lessons/demo/audio.mp3": "f1145b5fbd23760cebb8658f2139c26cde4bdfb06919556e9f1c3d310f4f13ee",
@@ -90,7 +90,7 @@
     "english/lessons/pimsleur-i-02/lesson.json": "c06a2755416301ee7b77d29bcb4c1feefb11180f5ab792a0ad67764f32fbc530",
     "english/player.css": "b1a2ac4f42164c99ea45b8508969d61d6be0758affd9ce99001d00374b0cf6e1",
     "english/player.js": "913e900e609546e1642227db5695287dd7785ff0055ac53979f11d4b7db1696f",
-    "english/release.json": "57e905bac619512a69da631f6fd3507011f8e9067ebac1bae86ff229942d3fd9",
+    "english/release.json": "3fcb87412df062ca764fba1145c208d265404e717f218ac74203ca4955a57ced",
     "examples/analytics.html": "489845496fb55a0edbc8b58724e93e925430a3dbc1715eb11ec42acf4e1f9dd3",
     "examples/analytics.md": "fd3324e87da9ab86138c10e32ff249fa7f1f01d198f18712393556734348061e",
     "examples/data-pipeline.html": "e2a32ace33ae92e8f4632c2a48f9b5a34b266fd2cc720da09b5ca200a8ee9724",
@@ -648,7 +648,7 @@
     "source_release_id": "english-successor-v1-a904a2d7e885",
     "source_revision": "sha256:a904a2d7e8856bf1db455fab39ddc1e9136d79923e8c74582d7c6c60dc3d9410",
     "source_release_manifest_sha256": "b2a19b5f7ab04761732001dc8d0975804e365fe035c76ff0bcc373a4de341b65",
-    "projection_release_sha256": "57e905bac619512a69da631f6fd3507011f8e9067ebac1bae86ff229942d3fd9",
+    "projection_release_sha256": "3fcb87412df062ca764fba1145c208d265404e717f218ac74203ca4955a57ced",
     "lesson_revisions": {
       "pimsleur-i-01": "pimsleur-i-01-v1-observer-b4eb11f612c3",
       "pimsleur-i-02": "pimsleur-i-02-v1-26c78350e61d",
@@ -991,8 +991,8 @@
     "MyTwoBrain",
     "Fact to Decision C1"
   ],
-  "publication_scope": "english_pimsleur_i30_ii01_public_course",
-  "release_id": "portfolio-emergent-r4-bilingual-20261121",
+  "publication_scope": "english_index_goatcounter_only",
+  "release_id": "portfolio-english-counter-20261210-a28df21b5581",
   "research_foundations": {
     "baseline_file_count": 475,
     "baseline_inventory_sha256": "5f611e59764a9c4168e622924d129634a6e42696ed4e5c925c77e7799898e38c",

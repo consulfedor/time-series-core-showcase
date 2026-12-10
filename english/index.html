@@ -28,6 +28,19 @@
   <link rel="stylesheet" href="./player.css">
   <link rel="stylesheet" href="./home.css">
   <script src="./home.js" defer></script>
+  <script>
+  (() => {
+    if (location.origin !== 'https://consulfedor.github.io' ||
+        !['/time-series-core-showcase/english/', '/time-series-core-showcase/english/index.html'].includes(location.pathname) ||
+        document.getElementById('english-index-goatcounter')) return;
+    const counter = document.createElement('script');
+    counter.id = 'english-index-goatcounter';
+    counter.setAttribute('data-goatcounter', 'https://consulfedor.goatcounter.com/count');
+    counter.async = true;
+    counter.src = 'https://gc.zgo.at/count.js';
+    document.head.appendChild(counter);
+  })();
+  </script>
 <style id="private-english-mobile-navigation">@media(max-width:440px){.home-tools{flex-wrap:wrap}.home-tools a,.home-tools a:first-child{min-width:0;flex:1 1 calc(50% - 4px);padding-inline:6px}}</style></head>
 <body class="home-page">
   <svg class="home-icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
