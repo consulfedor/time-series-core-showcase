@@ -108,7 +108,7 @@
     "harness-map.js": "f2da3e886cff64887984e5df00eca24bd442f6cd48b50436906620a5e3664bcd",
     "home-v2.css": "d0e7227f4c375c654e3958cd07303a9099b689b0bf8f9e75cf1c8126d9422b0c",
     "home-v2.js": "06f810f6ebad0da92e60063c0e03d179b3d99c805d6fca74d60d90c3ec6d9771",
-    "index.html": "69b082f28952aa11313fbebf0f777ab4b1ba067d2febd7940d452e40a9803a21",
+    "index.html": "dae916425b6350e3061c9982d4b921d9c62827cbf90a835b9492342b774565c7",
     "mnemonics.css": "0c715f82f7e067bccca2bfcaee5ed8f8d2635fa76de1622ee65bb27f9cfb257a",
     "mnemonics.js": "c6f38d74a0bf92f4d7eb565243c6ccf5a5f8b08f1273e2c88f4d87e58d1dcabf",
     "mytwobrain/README.md": "5186c06d372bf4a87fc512437600f172b1e62f17e44dedc6c9ca9736cfbdcaa7",
@@ -917,12 +917,17 @@
       "projects/socials/Fedor/portfolio/_maintenance/workspace.js": "149666571902360150781d3b099a4749fc6b690098503ad4aa6650a548476dc4",
       "projects/socials/Fedor/portfolio/portfolio-navigation.css": "18360db952d657dd68a74c576034b9f8b18853e1357e93b4d939eeb110e973b0",
       "projects/socials/Fedor/portfolio/portfolio-navigation.js": "585083c46589f6076e56b607fda50db86a2a785241bd34585a62fad2c7da8528",
-      "projects/socials/Fedor/portfolio/portfolio_navigation.py": "b8a717ba40afc6aa6d288f70c154264197802971be2ee21d0cc4846d6c49f328"
+      "projects/socials/Fedor/portfolio/portfolio_navigation.py": "3e352208a9d2a4f3e15c316693b3d80cfc2d855be89b2787989cbeb0e29d040b"
     },
     "unpaired_apps_do_not_gain_invented_translation": true,
     "version": "portfolio-navigation-r37-consistent-2",
     "workspace_entry": "mytwobrain/workspace.html#zone-workbench",
-    "workspace_entry_en": "en/mytwobrain/workspace.html#zone-workbench"
+    "workspace_entry_en": "en/mytwobrain/workspace.html#zone-workbench",
+    "home_english_entry": {
+      "route": "index.html",
+      "label": "Английский",
+      "destination": "english/index.html"
+    }
   },
   "navigation_correction": {
     "content_scope": "Common marked navigation overlay; reviewed Workspace controller lifecycle correction; exactly two cache-token substitutions; author text unchanged",
@@ -991,8 +996,8 @@
     "MyTwoBrain",
     "Fact to Decision C1"
   ],
-  "publication_scope": "english_index_goatcounter_only",
-  "release_id": "portfolio-english-counter-20261210-a28df21b5581",
+  "publication_scope": "main_english_navigation_only",
+  "release_id": "portfolio-main-english-navigation-20261211-r1",
   "research_foundations": {
     "baseline_file_count": 475,
     "baseline_inventory_sha256": "5f611e59764a9c4168e622924d129634a6e42696ed4e5c925c77e7799898e38c",
